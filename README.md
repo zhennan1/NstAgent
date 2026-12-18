@@ -6,6 +6,10 @@
   <a href="https://huggingface.co/datasets/zhennan1/NstAgent">🤗 Data</a>
 </p>
 
+## News
+
+- **[2026-12-17]** Our paper *Scaling Long-Form Story Generation via Narrative State Tracking* has been accepted to **ICLR 2027**.
+
 ## Try Online
 
 Try NstAgent online for free on our [project website](https://zhennan1.github.io/NstAgent/).
